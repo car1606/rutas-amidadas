@@ -1,0 +1,7 @@
+.navbar {
+    background-color: black;
+    text-align: center;
+    justify-content: space-around;
+    padding: 15px;
+    display: flex;
+}
